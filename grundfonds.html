@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grundfonds – Lernplattform Koch EFZ</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a href="index.html">🍳 Lernplattform Koch EFZ</a>
+      <nav><a href="index.html">← Alle Themen</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>🥣 Grundfonds</h1>
+    <p class="lead">Fonds sind die Basis für Saucen, Suppen und viele Gerichte. Wer sie sauber herstellt, legt das Fundament für gute Küche.</p>
+
+    <div class="box">
+      <h3>Lernziele</h3>
+      <ul class="goals">
+        <li>Ich erkläre, was ein Fond ist und wofür er verwendet wird.</li>
+        <li>Ich unterscheide hellen und braunen Fond und beschreibe die Herstellung.</li>
+        <li>Ich begründe, warum Knochen kalt angesetzt und Fonds nur leicht gesiedet werden.</li>
+        <li>Ich nenne die ungefähren Kochzeiten der wichtigsten Fonds.</li>
+      </ul>
+    </div>
+
+    <h2>Überblick</h2>
+    <div class="table-scroll box">
+      <table>
+        <thead>
+          <tr><th>Fond</th><th>Hauptzutaten</th><th>Besonderheit</th><th>Kochzeit (ca.)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Brauner Kalbsfond</strong></td><td>Kalbsknochen, Matignon, Tomatenpüree</td><td>Knochen und Gemüse rösten, tomatisieren, mehrmals ablöschen und glasieren</td><td>4–6 Std.</td></tr>
+          <tr><td><strong>Weisser Kalbsfond</strong></td><td>Kalbsknochen, Gemüsebündel</td><td>Knochen blanchieren, nicht rösten</td><td>2–3 Std.</td></tr>
+          <tr><td><strong>Rindsbouillon</strong></td><td>Rindsknochen, Siedfleisch, Gemüsebündel, gebräunte Zwiebel</td><td>Gebräunte Zwiebel gibt Farbe</td><td>3–4 Std.</td></tr>
+          <tr><td><strong>Geflügelfond</strong></td><td>Geflügelkarkassen, Gemüsebündel</td><td>Hell, vielseitig einsetzbar</td><td>1,5–2 Std.</td></tr>
+          <tr><td><strong>Fischfond</strong></td><td>Gräten von Weissfischen, Schalotten, Weisswein</td><td>Gräten wässern, Kiemen entfernen, kurze Kochzeit</td><td>20–30 Min.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Die wichtigsten Regeln</h2>
+    <div class="box">
+      <ul>
+        <li><strong>Kalt aufsetzen:</strong> Eiweiss löst sich langsam, gerinnt beim Erwärmen und bindet Trübstoffe. Diese steigen als Schaum auf und werden abgeschöpft. Der Fond wird so klar.</li>
+        <li><strong>Leicht sieden, nicht kochen:</strong> Starkes Kochen emulgiert Fett und Trübstoffe, der Fond wird trüb.</li>
+        <li><strong>Regelmässig abschäumen und entfetten.</strong></li>
+        <li><strong>Nicht oder kaum salzen:</strong> Fonds werden oft reduziert, das Salz konzentriert sich.</li>
+        <li><strong>Sorgfältig passieren</strong> (Spitzsieb, Passiertuch) und <strong>rasch herunterkühlen</strong>, zum Beispiel im Schockkühler.</li>
+      </ul>
+    </div>
+
+    <h2>Üben</h2>
+    <div class="tabs">
+      <button id="tab-quiz" class="active">Quiz</button>
+      <button id="tab-cards">Lernkarten</button>
+    </div>
+    <div id="quiz" class="box"></div>
+    <div id="cards" style="display:none"></div>
+  </main>
+
+  <footer>Berufsfachschule Koch EFZ · Lernplattform</footer>
+
+  <script src="assets/quiz.js"></script>
+  <script>
+    const QUIZ = [
+      { q: "Warum werden Knochen für einen Fond kalt aufgesetzt?",
+        o: ["Damit sie schneller weich werden", "Damit Eiweiss langsam gerinnt und Trübstoffe bindet", "Damit der Fond mehr Farbe bekommt", "Damit weniger Energie gebraucht wird"],
+        a: 1, e: "Beim langsamen Erwärmen gerinnt das gelöste Eiweiss, bindet Trübstoffe und steigt als Schaum auf. Den schöpfst du ab, und der Fond bleibt klar." },
+      { q: "Was passiert, wenn ein Fond stark kocht?",
+        o: ["Er wird klarer", "Er wird trüb", "Er wird heller", "Nichts, er ist nur schneller fertig"],
+        a: 1, e: "Starkes Kochen emulgiert Fett und Trübstoffe in die Flüssigkeit, der Fond wird trüb." },
+      { q: "Welcher Arbeitsschritt gehört zum braunen Kalbsfond, nicht aber zum weissen?",
+        o: ["Abschäumen", "Passieren", "Knochen rösten und tomatisieren", "Mit kaltem Wasser auffüllen"],
+        a: 2, e: "Beim braunen Fond werden Knochen und Matignon geröstet und mit Tomatenpüree tomatisiert. Daher stammen Farbe und Röstaromen." },
+      { q: "Wie lange wird ein Fischfond ungefähr gekocht?",
+        o: ["20–30 Minuten", "1–2 Stunden", "3–4 Stunden", "6 Stunden"],
+        a: 0, e: "Fischgräten geben ihren Geschmack schnell ab. Längeres Kochen macht den Fond bitter und trüb." },
+      { q: "Wozu gibt man eine gebräunte Zwiebel in die Rindsbouillon?",
+        o: ["Für die Bindung", "Für die Farbe", "Gegen das Schäumen", "Für die Haltbarkeit"],
+        a: 1, e: "Die angeröstete Zwiebelhälfte gibt der Bouillon eine schöne goldbraune Farbe und etwas Röstaroma." },
+      { q: "Warum werden Fonds kaum oder gar nicht gesalzen?",
+        o: ["Salz macht den Fond trüb", "Salz verhindert das Abschäumen", "Fonds werden oft reduziert, das Salz würde sich konzentrieren", "Salz verkürzt die Haltbarkeit"],
+        a: 2, e: "Ein Fond ist ein Grundprodukt. Wird er später eingekocht, wäre er sonst versalzen." },
+      { q: "Welche Gräten eignen sich am besten für einen Fischfond?",
+        o: ["Gräten von fetten Fischen wie Lachs oder Makrele", "Gräten von Weissfischen wie Seezunge oder Steinbutt", "Gräten von Forellen mit Kopf und Kiemen", "Alle Gräten eignen sich gleich gut"],
+        a: 1, e: "Weissfischgräten ergeben einen hellen, feinen Fond. Fette Fische machen ihn tranig, Kiemen bitter und trüb." },
+      { q: "Was ist nach dem Passieren eines Fonds wichtig?",
+        o: ["Zugedeckt bei Raumtemperatur stehen lassen", "Rasch herunterkühlen, zum Beispiel im Schockkühler", "Sofort einfrieren, ohne abzukühlen", "Nochmals eine Stunde kochen"],
+        a: 1, e: "Fonds sind ein idealer Nährboden für Bakterien. Darum muss der Temperaturbereich, in dem sie sich vermehren, schnell durchschritten werden." }
+    ];
+    const CARDS = [
+      ["Was ist ein Fond?", "Ein kräftiger, ungebundener Auszug aus Knochen, Parüren, Gemüse und Gewürzen, die Basis für Saucen und Suppen."],
+      ["Matignon", "Würfelig geschnittenes Röstgemüse, zum Beispiel Zwiebeln, Karotten und Sellerie."],
+      ["Tomatisieren", "Tomatenpüree mitrösten. Das gibt dem braunen Fond Farbe und Geschmack."],
+      ["Glasieren (beim braunen Fond)", "Mehrmals mit wenig Flüssigkeit ablöschen und einkochen, bis ein glänzender Belag entsteht."],
+      ["Blanchieren der Knochen", "Knochen kalt aufsetzen, kurz aufkochen und abschütten. So werden Trübstoffe entfernt, das ergibt einen klaren, hellen Fond."],
+      ["Glace", "Fond, der bis zur sirupartigen Konsistenz eingekocht wird, zum Beispiel Glace de viande."],
+      ["Kochzeit brauner Kalbsfond", "Ca. 4–6 Stunden, leicht siedend"],
+      ["Kochzeit Fischfond", "Ca. 20–30 Minuten"]
+    ];
+    initQuiz(document.getElementById("quiz"), QUIZ);
+    initCards(document.getElementById("cards"), CARDS);
+    initTabs();
+  </script>
+</body>
+</html>
